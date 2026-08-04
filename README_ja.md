@@ -2,19 +2,17 @@
 
 [English README](README.md)
 
-**シミュレータの確認を、もっと手元に。** RemoteSimは、シミュレータのライブ映像と主要な操作をスマホに届けます。机から離れていても、開発中のUIをすばやく確認できます。
+RemoteSimは、Macで動くmacOSアプリと、iPhone / iPadで動くiOSアプリを連携して使うアプリです。iOSアプリから、Mac上のiOSシミュレータの映像を確認・操作できます。
 
-## クイックスタート
+**シミュレータの確認を、もっと手元に。** RemoteSimは、シミュレータのライブ映像と主要な操作をiPhone / iPadに届けます。Macから離れていても、開発中のUIをすばやく確認できます。
 
-1. PCアプリをHomebrewまたはDMGからインストールします。
-2. PCアプリとスマホのRemoteSimを起動します。
-3. PCとスマホを同じネットワークまたはVPNへ接続します。
-4. 初回設定ではiCloudによる自動接続を確認します。共有する場合は、PCアプリの設定画面から「アプリURLを共有」を選び、AirDropでスマホへ送信します。
-5. シミュレータを選び、表示と操作を始めます。
+RemoteSimを使うには、macOSアプリをHomebrewまたはDMGから、iPhone / iPad用のiOSアプリをApp Storeからインストールします。
 
-## PCアプリをインストール
+## アプリをインストール
 
-### Homebrew
+### macOSアプリ
+
+#### Homebrew
 
 ```bash
 brew tap kmatsushita1012/tap
@@ -28,21 +26,34 @@ brew update
 brew upgrade --cask remote-sim
 ```
 
-### DMG
+#### DMG
 
 最新版の[RemoteSim.dmg](https://github.com/kmatsushita1012/RemoteSim/releases/latest/download/RemoteSim.dmg)をダウンロードして開き、`RemoteSim.app`をアプリケーションへ移動します。
+
+### iPhone / iPad用iOSアプリ
+
+App StoreからRemoteSimをインストールします。
+
+https://apps.apple.com/co/app/remotesim/id6777329399
+
+## クイックスタート
+
+1. MacのmacOSアプリとiPhone / iPadのRemoteSimを起動します。
+2. MacとiPhone / iPadを同じネットワークまたはVPNへ接続します。
+3. 初回設定ではiCloudによる自動接続を確認します。共有する場合は、macOSアプリの設定画面から「アプリURLを共有」を選び、AirDropでiPhone / iPadへ送信します。
+4. シミュレータを選び、表示と操作を始めます。
 
 ## できること
 
 - シミュレータ画面をリアルタイムに表示
-- タップ、スワイプ、文字入力
+- iPhone / iPadからタップ、スワイプ、文字入力
 - 表示するシミュレータの切り替え
 - UI確認に集中できるフルスクリーン表示
 - 共有または自動検出した接続情報による再接続
 
 ## 接続について
 
-PCとスマホが、同じネットワークまたはVPNを通じて互いに到達できる必要があります。PCアプリを起動し、操作したいシミュレータへアクセスできる状態にしてください。
+MacとiPhone / iPadが、同じネットワークまたはVPNを通じて互いに到達できる必要があります。Macアプリを起動し、操作したいシミュレータへアクセスできる状態にしてください。
 
 ## リリース
 
