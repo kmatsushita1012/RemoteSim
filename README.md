@@ -21,6 +21,13 @@ brew tap kmatsushita1012/tap
 brew install --cask remote-sim
 ```
 
+To update an existing installation:
+
+```bash
+brew update
+brew upgrade --cask remote-sim
+```
+
 ### DMG
 
 Download the latest [RemoteSim.dmg](https://github.com/kmatsushita1012/RemoteSim/releases/latest/download/RemoteSim.dmg), open it, and move `RemoteSim.app` to Applications.

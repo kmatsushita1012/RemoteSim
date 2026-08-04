@@ -21,6 +21,13 @@ brew tap kmatsushita1012/tap
 brew install --cask remote-sim
 ```
 
+インストール済みのアプリを更新する場合：
+
+```bash
+brew update
+brew upgrade --cask remote-sim
+```
+
 ### DMG
 
 最新版の[RemoteSim.dmg](https://github.com/kmatsushita1012/RemoteSim/releases/latest/download/RemoteSim.dmg)をダウンロードして開き、`RemoteSim.app`をアプリケーションへ移動します。
